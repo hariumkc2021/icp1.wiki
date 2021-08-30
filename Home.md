@@ -16,6 +16,7 @@ Welcome to Web/Mobile programming!
 * Create a new a new branch inside the Github account.
 * Shift from "master" to newly created branch using "git checkout branch first-branch" command.
 * Commit the changes and push the code to git using "git push origin first-branch"
+![](https://github.com/hariumkc2021/icp1/blob/first-branch/screens/icp1push.PNG)
 
 
 
