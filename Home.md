@@ -8,6 +8,7 @@ Welcome to Web/Mobile programming!
 * Download visual studio code editor.
 * Download Git application(Git bash).
 * Open terminal inside Vs code by entering "Ctrl+ ~".
+![](https://github.com/hariumkc2021/icp1/blob/first-branch/screens/icp1vs.PNG)
 * Check for git version by entering "git --version".
 * Clone the repository by entering "git clone https://github.com/hariumkc2021/icp1.git".
 * Enter into the cloned folder using "cd" command
