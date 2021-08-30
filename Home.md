@@ -14,7 +14,7 @@ Welcome to Web/Mobile programming!
 * Create "index.html" file inside the icp1 folder and type some html code, save it.
 * Create a new a new branch inside the Github account.
 * Shift from "master" to newly created branch using "git checkout branch first-branch" command.
-* Push the code to git using "git push origin first-branch"
+* Commit the changes and push the code to git using "git push origin first-branch"
 
 
 
