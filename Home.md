@@ -4,6 +4,7 @@ Welcome to Web/Mobile programming!
 **Steps for setting  Github and Code editer**
 
 1.Signingup into git account and create a new repository
+![](https://github.com/hariumkc2021/icp1/blob/first-branch/screens/icp1git.PNG)
 2.Download visual studio code editor.
 3.Download Git application(Git bash).
 4.Open terminal inside Vs code by entering "Ctrl+ ~".
