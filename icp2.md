@@ -11,8 +11,8 @@ Open in chrome browser
 2.# Google task
 Creating a folder called Google task => index.html,style.css
 
-![](https://github.com/hariumkc2021/icp1/blob/first-branch/screens/icp2c.PNG)
+![](https://github.com/hariumkc2021/icp1/blob/first-branch/screens/icp2d.PNG)
 
 Open in chrome browser
-![](https://github.com/hariumkc2021/icp1/blob/first-branch/screens/icp2d.PNG)
+![](https://github.com/hariumkc2021/icp1/blob/first-branch/screens/icp2e.PNG)
  
