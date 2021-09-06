@@ -21,3 +21,6 @@ Open in chrome browser
 Create icp2b.html page
 
 ![](https://github.com/hariumkc2021/icp1/blob/first-branch/screens/icp2f.PNG)
+
+Open in browser
+![](https://github.com/hariumkc2021/icp1/blob/first-branch/screens/icp2g.PNG)
