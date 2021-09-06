@@ -16,3 +16,8 @@ Creating a folder called Google task => index.html,style.css
 Open in chrome browser
 ![](https://github.com/hariumkc2021/icp1/blob/first-branch/screens/icp2e.PNG)
  
+3.# Css task
+
+Create icp2b.html page
+
+![](https://github.com/hariumkc2021/icp1/blob/first-branch/screens/icp2f.PNG)
