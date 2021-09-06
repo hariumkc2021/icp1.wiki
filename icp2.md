@@ -5,7 +5,7 @@ Create icp2a.html page
 
 Open in chrome browser
 
-![](https://github.com/hariumkc2021/icp1/blob/first-branch/screens/icp2a.PNG)
+![](https://github.com/hariumkc2021/icp1/blob/first-branch/screens/icp2b.PNG)
 
 
  
